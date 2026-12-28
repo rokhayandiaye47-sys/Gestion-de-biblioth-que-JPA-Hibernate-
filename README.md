@@ -93,7 +93,7 @@ La solution étudiée consiste à utiliser `JOIN FETCH` afin de charger les donn
 
 ## 9. Auteur du projet
 
-**Nom :** [Ton nom et prénom]  
+**Nom :**Rokhaya NDIAYE
 **Formation :** Licence 3 – Informatique de Gestion  
 **Module :** Java – JPA / Hibernate  
 **Année universitaire :** 2026-2027
