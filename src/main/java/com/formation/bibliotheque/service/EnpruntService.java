@@ -9,7 +9,6 @@ import java.util.List;
 import java.util.function.Consumer;
 
 public class EnpruntService {
-    // Une seule transaction pour l'emprunt ET le livre
     private void transaction(Consumer<EntityManager> action) {
         EntityManager em = JpaUtil.getEntityManager();
         try {
@@ -59,7 +58,6 @@ public class EnpruntService {
             e.getLivre().setDisponible(true);
         });
     }
-    // Règle : seul un emprunt non retourné est modifiable
     public void update(long id, String nom, LocalDate prevue) {
         transaction(em -> {
             Emprunt e = chercher(em, id);
@@ -70,7 +68,6 @@ public class EnpruntService {
             e.setStatut(statut(prevue));
         });
     }
-    // Règle : seul un emprunt retourné peut être supprimé
     public void delete(long id) {
         transaction(em -> {
             Emprunt e = chercher(em, id);
